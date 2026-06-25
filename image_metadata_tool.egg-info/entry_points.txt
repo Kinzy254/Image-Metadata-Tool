@@ -1,0 +1,2 @@
+[console_scripts]
+image-meta = image_metadata_tool.cli:main

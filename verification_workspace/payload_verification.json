@@ -1,0 +1,181 @@
+{
+    "file": {
+        "filename": "diagnostic_target.png",
+        "extension": ".png",
+        "absolute_path": "C:\\Users\\Angel\\Desktop\\Imagemeta\\verification_workspace\\diagnostic_target.png",
+        "parent_directory": "C:\\Users\\Angel\\Desktop\\Imagemeta\\verification_workspace",
+        "mime_type": "image/png",
+        "file_size_bytes": 547002,
+        "allocated_size_bytes": 547002,
+        "created_time": 1782391515.571525,
+        "modified_time": 1782393846.613501,
+        "accessed_time": 1782393846.613501,
+        "permissions": "0o666",
+        "owner": "0"
+    },
+    "hashes": {
+        "md5": "42ed68dd0f314c596dc70a51ec2d2fcc",
+        "sha1": "5032045c3fb69688e8e6382079c1f4c1bd04367d",
+        "sha256": "9de81c68de68d4f1c3c192a3c6674ea68e9e8c7f4f5bdf838c12f697d0e23edb",
+        "sha512": "18e1b93ed22cd5cbb3128ffba9517575e36b4292cc4a2c5302ebf041003ec33a23d2ca61e5a14d3923a6c1d36abb108fd185810cd84638be08a2b7a14c5119b7",
+        "crc32": "c2cd6d55",
+        "average_hash": "FAILED_TO_COMPUTE_PERCEPTUAL_HASH",
+        "difference_hash": "FAILED_TO_COMPUTE_PERCEPTUAL_HASH",
+        "wavelet_hash": "FAILED_TO_COMPUTE_PERCEPTUAL_HASH",
+        "color_hash": "FAILED_TO_COMPUTE_PERCEPTUAL_HASH"
+    },
+    "image": {
+        "width": 512,
+        "height": 512,
+        "pixel_count": 262144,
+        "aspect_ratio": 1.0,
+        "megapixels": 0.262,
+        "channels": 4,
+        "bit_depth": 8,
+        "dtype": "uint8",
+        "has_alpha": true,
+        "orientation": 1
+    },
+    "colors": {
+        "average_rgb": [
+            159.01398849487305,
+            146.50202178955078,
+            146.56729125976562
+        ],
+        "average_hsv": [
+            67.16644668579102,
+            126.27483749389648,
+            196.8217010498047
+        ],
+        "average_lab": [
+            163.12909317016602,
+            134.79359817504883,
+            130.9460220336914
+        ],
+        "median_color": [
+            159,
+            165,
+            166
+        ],
+        "min_color": [
+            0,
+            0,
+            0
+        ],
+        "max_color": [
+            255,
+            255,
+            255
+        ],
+        "dominant_colors_kmeans": [
+            [
+                255,
+                0,
+                0
+            ],
+            [
+                235,
+                235,
+                235
+            ],
+            [
+                134,
+                206,
+                63
+            ],
+            [
+                134,
+                63,
+                206
+            ],
+            [
+                54,
+                55,
+                55
+            ]
+        ],
+        "colorfulness_metric": 102.55686600156385,
+        "color_entropy": 6.27353721849474,
+        "color_variance": [
+            5782.1350620562,
+            8872.16379900116,
+            8865.724330805713
+        ]
+    },
+    "quality": {
+        "brightness": 150.23858642578125,
+        "contrast": 77.71615751735011,
+        "sharpness_laplacian": 1665.78901534318,
+        "blur_score": 0.0006003160849048912,
+        "noise_estimate_sigma": 3.601718529214546,
+        "dynamic_range_db": 48.16479930623699,
+        "entropy": 6.848189353942871,
+        "edge_density": 0.045627593994140625,
+        "gradient_magnitude_mean": 36.35869331316124,
+        "snr_db": 32.40519321584041
+    },
+    "statistics": {
+        "mean": 150.23858642578125,
+        "median": 155.0,
+        "variance": 6039.801139261574,
+        "standard_deviation": 77.71615751735011,
+        "skewness": -0.03460741569360178,
+        "kurtosis": -1.37633232656472,
+        "percentiles": {
+            "p10": 49.0,
+            "p25": 76.0,
+            "p50": 155.0,
+            "p75": 221.0,
+            "p90": 255.0,
+            "p99": 255.0
+        }
+    },
+    "compression": {
+        "compression_type": "PNG",
+        "compression_ratio": 1.916950943506605,
+        "jpeg_quality_estimate": null,
+        "is_progressive": false,
+        "is_lossless": true,
+        "dpi_horizontal": 72.0,
+        "dpi_vertical": 72.0,
+        "has_embedded_thumbnail": false
+    },
+    "transparency": {
+        "alpha_channel_present": true,
+        "percentage_transparent": 6.25,
+        "percentage_opaque": 93.75,
+        "fully_transparent_pixels": 16384
+    },
+    "embedded_metadata": {
+        "SourceFile": "verification_workspace/diagnostic_target.png",
+        "ExifToolVersion": 13.59,
+        "FileName": "diagnostic_target.png",
+        "Directory": "verification_workspace",
+        "FileSize": "547 kB",
+        "FileModifyDate": "2026:06:25 16:24:07+03:00",
+        "FileAccessDate": "2026:06:25 16:24:07+03:00",
+        "FileCreateDate": "2026:06:25 15:45:16+03:00",
+        "FilePermissions": "-rw-rw-rw-",
+        "FileType": "PNG",
+        "FileTypeExtension": "png",
+        "MIMEType": "image/png",
+        "ImageWidth": 512,
+        "ImageHeight": 512,
+        "BitDepth": 8,
+        "ColorType": "RGB with Alpha",
+        "Compression": "Deflate/Inflate",
+        "Filter": "Adaptive",
+        "Interlace": "Noninterlaced",
+        "ImageSize": "512x512",
+        "Megapixels": 0.262
+    },
+    "analysis": {
+        "scene_classification_placeholder": null,
+        "object_detection_placeholder": null,
+        "face_count_placeholder": null,
+        "ocr_text_placeholder": null
+    },
+    "warnings": [],
+    "errors": [],
+    "processing_time_ms": 2330.45
+}

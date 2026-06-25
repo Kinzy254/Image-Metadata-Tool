@@ -1,0 +1,261 @@
+{
+    "file": {
+        "filename": "IMG_20240318_164911.jpg",
+        "extension": ".jpg",
+        "absolute_path": "C:\\Users\\{name}\\Pictures\\IMG_20240318_164911.jpg",
+        "parent_directory": "C:\\Users\\{name}\\Pictures",
+        "mime_type": "image/jpeg",
+        "file_size_bytes": 4581005,
+        "allocated_size_bytes": 4581005,
+        "created_time": 1710879064.4167974,
+        "modified_time": 1710879077.7326865,
+        "accessed_time": 1782408211.1388125,
+        "permissions": "0o666",
+        "owner": "0"
+    },
+    "hashes": {
+        "md5": "39aab96c8807b578dd8d20a53b20bd3a",
+        "sha1": "f53933273d508f8277c3c0ce2157ad5ee55ab348",
+        "sha256": "81bfc6bde87f868c3a4dbda276650ee2f7dc40f7d8b0ad2edafd4d689522e15d",
+        "sha512": "4375712d1a8091df61d78becc9e8c5ca5d382351da5feb45a314f2ff03784758fb8a08f07cdb51747a84caacefe24cd05a0773081483ecf9fa4185c2935106d6",
+        "crc32": "fac4593e",
+        "average_hash": "FAILED_TO_COMPUTE_PERCEPTUAL_HASH",
+        "difference_hash": "FAILED_TO_COMPUTE_PERCEPTUAL_HASH",
+        "wavelet_hash": "FAILED_TO_COMPUTE_PERCEPTUAL_HASH",
+        "color_hash": "FAILED_TO_COMPUTE_PERCEPTUAL_HASH"
+    },
+    "image": {
+        "width": 2256,
+        "height": 4000,
+        "pixel_count": 9024000,
+        "aspect_ratio": 0.564,
+        "megapixels": 9.024,
+        "channels": 3,
+        "bit_depth": 8,
+        "dtype": "uint8",
+        "has_alpha": false,
+        "orientation": 1
+    },
+    "colors": {
+        "average_rgb": [
+            125.207054410461,
+            134.63269259751772,
+            136.94289671985817
+        ],
+        "average_hsv": [
+            59.715135305851064,
+            68.22887610815603,
+            149.48124235372342
+        ],
+        "average_lab": [
+            139.24626263297873,
+            126.7458515070922,
+            126.20086657801419
+        ],
+        "median_color": [
+            137,
+            159,
+            150
+        ],
+        "min_color": [
+            0,
+            0,
+            0
+        ],
+        "max_color": [
+            255,
+            255,
+            255
+        ],
+        "dominant_colors_kmeans": [
+            [
+                171,
+                164,
+                154
+            ],
+            [
+                83,
+                85,
+                84
+            ],
+            [
+                26,
+                30,
+                29
+            ],
+            [
+                216,
+                218,
+                219
+            ],
+            [
+                90,
+                182,
+                236
+            ]
+        ],
+        "colorfulness_metric": 49.943803370016916,
+        "color_entropy": 5.2046992192502906,
+        "color_variance": [
+            4781.29687462858,
+            4424.2790568992605,
+            5345.075576094874
+        ]
+    },
+    "quality": {
+        "brightness": 132.09695866578014,
+        "contrast": 65.67373331569364,
+        "sharpness_laplacian": 2833.1263570717365,
+        "blur_score": 0.00035296694840567764,
+        "noise_estimate_sigma": 2.428593203350392,
+        "dynamic_range_db": 48.16479930623699,
+        "entropy": 7.714404582977295,
+        "edge_density": 0.21836846187943262,
+        "gradient_magnitude_mean": 113.87529856212588,
+        "snr_db": 34.71040322595033
+    },
+    "statistics": {
+        "mean": 132.09695866578014,
+        "median": 154.0,
+        "variance": 4313.039247620849,
+        "standard_deviation": 65.67373331569364,
+        "skewness": -0.4228676789202133,
+        "kurtosis": -0.9362889172472673,
+        "percentiles": {
+            "p10": 30.0,
+            "p25": 71.0,
+            "p50": 154.0,
+            "p75": 179.0,
+            "p90": 204.0,
+            "p99": 251.0
+        }
+    },
+    "compression": {
+        "compression_type": "JPG",
+        "compression_ratio": 5.90962026891479,
+        "jpeg_quality_estimate": null,
+        "is_progressive": false,
+        "is_lossless": false,
+        "dpi_horizontal": 72.0,
+        "dpi_vertical": 72.0,
+        "has_embedded_thumbnail": false
+    },
+    "transparency": {
+        "alpha_channel_present": false,
+        "percentage_transparent": 0.0,
+        "percentage_opaque": 100.0,
+        "fully_transparent_pixels": 0
+    },
+    "embedded_metadata": {
+        "SourceFile": "C:/Users/{name}/Pictures/IMG_20240318_164911.jpg",
+        "ExifToolVersion": 13.59,
+        "FileName": "IMG_20240318_164911.jpg",
+        "Directory": "C:/Users/{name}/Pictures",
+        "FileSize": "4.6 MB",
+        "ZoneIdentifier": "Exists",
+        "FileModifyDate": "2024:03:19 23:11:18+03:00",
+        "FileAccessDate": "2026:06:25 20:24:34+03:00",
+        "FileCreateDate": "2024:03:19 23:11:04+03:00",
+        "FilePermissions": "-rw-rw-rw-",
+        "FileType": "JPEG",
+        "FileTypeExtension": "jpg",
+        "MIMEType": "image/jpeg",
+        "ExifByteOrder": "Little-endian (Intel, II)",
+        "ImageWidth": 2256,
+        "ImageHeight": 4000,
+        "EncodingProcess": "Baseline DCT, Huffman coding",
+        "BitsPerSample": 8,
+        "ColorComponents": 3,
+        "YCbCrSubSampling": "YCbCr4:2:0 (2 2)",
+        "Mirror": false,
+        "SensorType": "rear",
+        "Hdr": "auto",
+        "OpMode": 36869,
+        "SmallPicture": false,
+        "AIScene": 0,
+        "FilterId": 66048,
+        "ZoomMultiple": 1,
+        "Make": "Xiaomi",
+        "Orientation": "Horizontal (normal)",
+        "ModifyDate": "2024:03:18 16:49:11",
+        "GPSLatitude": "0 deg 10' 9.92\" S",
+        "GPSAltitude": "1878.8 m Above Sea Level",
+        "GPSLatitudeRef": "South",
+        "GPSSpeed": 0,
+        "GPSAltitudeRef": "Above Sea Level",
+        "GPSProcessingMethod": "network",
+        "GPSSpeedRef": "km/h",
+        "GPSVersionID": "2.2.0.0",
+        "GPSLongitudeRef": "East",
+        "GPSTimeStamp": "13:48:54",
+        "GPSLongitude": "35 deg 57' 57.36\" E",
+        "GPSDateStamp": "2024:03:18",
+        "YResolution": 72,
+        "XResolution": 72,
+        "Model": "2303CRA44A",
+        "Software": "MediaTek Camera Application",
+        "ImageDescription": "",
+        "YCbCrPositioning": "Co-sited",
+        "ExifVersion": "0220",
+        "ExposureCompensation": 0,
+        "ExposureProgram": "Not Defined",
+        "ColorSpace": "sRGB",
+        "MaxApertureValue": 1.0,
+        "ExifImageHeight": 4000,
+        "BrightnessValue": 14.1,
+        "DateTimeOriginal": "2024:03:18 16:49:11",
+        "FlashpixVersion": "0100",
+        "SubSecTimeOriginal": 969,
+        "WhiteBalance": "Auto",
+        "InteropIndex": "R98 - DCF basic file (sRGB)",
+        "InteropVersion": "0100",
+        "RecommendedExposureIndex": 0,
+        "ExposureMode": "Auto",
+        "ExposureTime": "1/503",
+        "OffsetTime": "+03:00",
+        "Flash": "Off, Did not fire",
+        "SubSecTime": 969,
+        "FNumber": 1.9,
+        "ExifImageWidth": 2256,
+        "ISO": 50,
+        "ComponentsConfiguration": "Y, Cb, Cr, -",
+        "OffsetTimeDigitized": "+03:00",
+        "FocalLengthIn35mmFormat": "0 mm",
+        "SubSecTimeDigitized": 969,
+        "DigitalZoomRatio": 1,
+        "CreateDate": "2024:03:18 16:49:11",
+        "ShutterSpeedValue": 0,
+        "MeteringMode": "Center-weighted average",
+        "FocalLength": "5.9 mm",
+        "SensitivityType": "Unknown",
+        "OffsetTimeOriginal": "+03:00",
+        "SceneCaptureType": "Standard",
+        "LightSource": "Other",
+        "ResolutionUnit": "inches",
+        "XiaomiModel": "Redmi Note 12S",
+        "Compression": "JPEG (old-style)",
+        "ThumbnailOffset": 4164,
+        "ThumbnailLength": 20736,
+        "ThumbnailImage": "(Binary data 20736 bytes, use -b option to extract)",
+        "Aperture": 1.9,
+        "ImageSize": "2256x4000",
+        "Megapixels": 9.0,
+        "ShutterSpeed": "1/503",
+        "SubSecCreateDate": "2024:03:18 16:49:11.969+03:00",
+        "SubSecDateTimeOriginal": "2024:03:18 16:49:11.969+03:00",
+        "SubSecModifyDate": "2024:03:18 16:49:11.969+03:00",
+        "GPSDateTime": "2024:03:18 13:48:54Z",
+        "FocalLength35efl": "5.9 mm",
+        "GPSPosition": "0 deg 10' 9.92\" S, 35 deg 57' 57.36\" E",
+        "LightValue": 11.8
+    },
+    "analysis": {
+        "scene_classification_placeholder": null,
+        "object_detection_placeholder": null,
+        "face_count_placeholder": null,
+        "ocr_text_placeholder": null
+    },
+    "warnings": [],
+    "errors": [],
+    "processing_time_ms": 30352.98
+}
